@@ -1,0 +1,290 @@
+{
+  "lines": [
+    {
+      "id": "main-line",
+      "name": "Main Line",
+      "description": "Colombo to Badulla via Kandy - Scenic hill country route",
+      "direction": "Up-country",
+      "stations": [
+        {
+          "name": "Colombo Fort",
+          "code": "CFT",
+          "isMajor": true,
+          "zone": "Colombo",
+          "platforms": 5
+        },
+        {
+          "name": "Maradana",
+          "code": "MRD",
+          "isMajor": false,
+          "zone": "Colombo",
+          "platforms": 3
+        },
+        {
+          "name": "Ragama",
+          "code": "RGM",
+          "isMajor": true,
+          "zone": "Gampaha",
+          "platforms": 4,
+          "junction": true
+        },
+        {
+          "name": "Polgahawela",
+          "code": "PLW",
+          "isMajor": true,
+          "zone": "Kurunegala",
+          "platforms": 3,
+          "junction": true
+        },
+        {
+          "name": "Peradeniya",
+          "code": "PRD",
+          "isMajor": true,
+          "zone": "Kandy",
+          "platforms": 4,
+          "junction": true
+        },
+        {
+          "name": "Kandy",
+          "code": "KDY",
+          "isMajor": true,
+          "zone": "Kandy",
+          "platforms": 3
+        },
+        {
+          "name": "Nawalapitiya",
+          "code": "NWP",
+          "isMajor": false,
+          "zone": "Central",
+          "platforms": 2
+        },
+        {
+          "name": "Hatton",
+          "code": "HTN",
+          "isMajor": true,
+          "zone": "Central",
+          "platforms": 2
+        },
+        {
+          "name": "Nanu Oya",
+          "code": "NOY",
+          "isMajor": false,
+          "zone": "Central",
+          "platforms": 2,
+          "altitude": 1600
+        },
+        {
+          "name": "Ella",
+          "code": "ELA",
+          "isMajor": true,
+          "zone": "Uva",
+          "platforms": 2,
+          "scenic": true
+        },
+        {
+          "name": "Badulla",
+          "code": "BDL",
+          "isMajor": true,
+          "zone": "Uva",
+          "platforms": 3,
+          "terminus": true
+        }
+      ]
+    },
+    {
+      "id": "coastal-line",
+      "name": "Coastal Line",
+      "description": "Colombo to Beliatta via Galle - Scenic ocean views",
+      "direction": "South",
+      "stations": [
+        {
+          "name": "Colombo Fort",
+          "code": "CFT",
+          "isMajor": true,
+          "zone": "Colombo",
+          "platforms": 5
+        },
+        {
+          "name": "Bambalapitiya",
+          "code": "BMP",
+          "isMajor": false,
+          "zone": "Colombo",
+          "platforms": 2
+        },
+        {
+          "name": "Moratuwa",
+          "code": "MRW",
+          "isMajor": false,
+          "zone": "Colombo",
+          "platforms": 2
+        },
+        {
+          "name": "Panadura",
+          "code": "PND",
+          "isMajor": true,
+          "zone": "Western",
+          "platforms": 3
+        },
+        {
+          "name": "Kalutara",
+          "code": "KLT",
+          "isMajor": false,
+          "zone": "Western",
+          "platforms": 2
+        },
+        {
+          "name": "Galle",
+          "code": "GAL",
+          "isMajor": true,
+          "zone": "Southern",
+          "platforms": 4,
+          "historic": true
+        },
+        {
+          "name": "Matara",
+          "code": "MTR",
+          "isMajor": true,
+          "zone": "Southern",
+          "platforms": 3
+        },
+        {
+          "name": "Beliatta",
+          "code": "BLT",
+          "isMajor": false,
+          "zone": "Southern",
+          "platforms": 2,
+          "newStation": true
+        }
+      ]
+    },
+    {
+      "id": "puttalam-line",
+      "name": "Puttalam Line",
+      "description": "Colombo to Puttalam via Negombo - West coast route",
+      "direction": "North-West",
+      "stations": [
+        {
+          "name": "Colombo Fort",
+          "code": "CFT",
+          "isMajor": true,
+          "zone": "Colombo",
+          "platforms": 5
+        },
+        {
+          "name": "Maradana",
+          "code": "MRD",
+          "isMajor": false,
+          "zone": "Colombo",
+          "platforms": 3
+        },
+        {
+          "name": "Ragama",
+          "code": "RGM",
+          "isMajor": true,
+          "zone": "Gampaha",
+          "platforms": 4,
+          "junction": true
+        },
+        {
+          "name": "Negombo",
+          "code": "NGB",
+          "isMajor": true,
+          "zone": "Gampaha",
+          "platforms": 3,
+          "airport": true
+        },
+        {
+          "name": "Chilaw",
+          "code": "CLW",
+          "isMajor": false,
+          "zone": "North Western",
+          "platforms": 2
+        },
+        {
+          "name": "Puttalam",
+          "code": "PTM",
+          "isMajor": true,
+          "zone": "North Western",
+          "platforms": 2,
+          "terminus": true
+        }
+      ]
+    },
+    {
+      "id": "northern-line",
+      "name": "Northern Line",
+      "description": "Colombo to Jaffna via Anuradhapura - Central heartland route",
+      "direction": "North",
+      "stations": [
+        {
+          "name": "Colombo Fort",
+          "code": "CFT",
+          "isMajor": true,
+          "zone": "Colombo",
+          "platforms": 5
+        },
+        {
+          "name": "Maradana",
+          "code": "MRD",
+          "isMajor": false,
+          "zone": "Colombo",
+          "platforms": 3
+        },
+        {
+          "name": "Ragama",
+          "code": "RGM",
+          "isMajor": true,
+          "zone": "Gampaha",
+          "platforms": 4,
+          "junction": true
+        },
+        {
+          "name": "Polgahawela",
+          "code": "PLW",
+          "isMajor": true,
+          "zone": "Kurunegala",
+          "platforms": 3,
+          "junction": true
+        },
+        {
+          "name": "Kurunegala",
+          "code": "KNG",
+          "isMajor": true,
+          "zone": "North Western",
+          "platforms": 3
+        },
+        {
+          "name": "Anuradhapura",
+          "code": "ADP",
+          "isMajor": true,
+          "zone": "North Central",
+          "platforms": 3,
+          "historic": true
+        },
+        {
+          "name": "Vavuniya",
+          "code": "VNY",
+          "isMajor": true,
+          "zone": "Northern",
+          "platforms": 2
+        },
+        {
+          "name": "Jaffna",
+          "code": "JFN",
+          "isMajor": true,
+          "zone": "Northern",
+          "platforms": 3,
+          "terminus": true
+        },
+        {
+          "name": "Kankesanturai",
+          "code": "KST",
+          "isMajor": false,
+          "zone": "Northern",
+          "platforms": 2,
+          "terminus": true
+        }
+      ]
+    }
+  ]
+}
